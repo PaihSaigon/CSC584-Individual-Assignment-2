@@ -6,8 +6,8 @@
 
 - **Name:** Faiz Nur Iman
 - **Student ID:** 2026137397
-- **Course:** CSC584
-- **Institution:** Universiti Teknologi MARA (UiTM)
+- **Class:** CS2404C
+
 
 ## 1. Project Description
 
@@ -82,35 +82,3 @@ Default local application URL:
 http://localhost:8080/ProfileManagementSystem/
 
 The URL may differ depending on the GlassFish configuration.
-
-## 7. System Screenshots
-
-### Student Registration
-
-![Student Registration](screenshots/01_registration.png)
-
-### Successful Registration
-
-![Successful Registration](screenshots/02_profile_saved.png)
-
-### View All Student Profiles
-
-![All Student Profiles](screenshots/03_all_profiles.png)
-
-### Search by Student ID
-
-![Search by Student ID](screenshots/04_search_id.png)
-
-### Search by Name
-
-![Search by Name](screenshots/05_search_name.png)
-
-### No Matching Results
-
-![No Matching Results](screenshots/06_no_results.png)
-
-### Database Records
-
-![Database Records](screenshots/07_database.png)
-
-
