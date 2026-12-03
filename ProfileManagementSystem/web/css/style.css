@@ -1,0 +1,108 @@
+
+/* General page design */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+    margin: 0;
+    padding: 30px 15px;
+    color: #333;
+}
+
+/* Main container */
+.container {
+    max-width: 550px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Page title */
+h1 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+/* Description */
+.description {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Form labels */
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Input boxes */
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+/* Input focus effect */
+input:focus, textarea:focus {
+    border-color: #2563eb;
+    outline: none;
+}
+
+/* Submit button */
+button, .btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover, .btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Profile information */
+.profile-item {
+    background-color: #f8fafc;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+}
+
+.profile-item h3 {
+    margin: 0 0 8px;
+    color: #2563eb;
+    font-size: 15px;
+}
+
+.profile-item p {
+    margin: 0;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+/* Mobile screen */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+        margin: 10px auto;
+    }
+}
